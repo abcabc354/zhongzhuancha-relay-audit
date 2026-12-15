@@ -123,3 +123,10 @@ flowchart LR
 ## License
 
 MIT
+
+## 相关公开工具与实测数据
+
+- **实时可用率与报价看板**：[中转查总览](https://zhongzhuancha.com/transit) · [GPT 分族榜](https://zhongzhuancha.com/transit/gpt) · [Claude 分族榜](https://zhongzhuancha.com/transit/claude)
+- **月度 72h 公开 CSV 数据集（CC BY 4.0）**：[`abcabc354/ai-relay-benchmark-data`](https://github.com/abcabc354/ai-relay-benchmark-data)
+- **轻量 Go 测活 CLI**：[`abcabc354/zzc-check`](https://github.com/abcabc354/zzc-check)（[pkg.go.dev](https://pkg.go.dev/github.com/abcabc354/zzc-check@v0.1.0) · [Docker Hub](https://hub.docker.com/r/july107/zzc-check)）
+- **只读 MCP Server**：[`abcabc354/zhongzhuancha-mcp`](https://github.com/abcabc354/zhongzhuancha-mcp)
